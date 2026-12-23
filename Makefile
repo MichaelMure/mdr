@@ -15,7 +15,15 @@ build:
 install:
 	go install -ldflags "$(LDFLAGS)" .
 
+GOX_OSARCH:=linux/386 linux/amd64 linux/arm linux/arm64 \
+	darwin/amd64 darwin/arm64 \
+	windows/386 windows/amd64 windows/arm64 \
+	freebsd/386 freebsd/amd64 freebsd/arm64 \
+	openbsd/386 openbsd/amd64 openbsd/arm64 \
+	netbsd/386 netbsd/amd64 netbsd/arm64 \
+	dragonfly/amd64
+
 releases:
-	gox -ldflags "$(LDFLAGS)" -output "dist/{{.Dir}}_{{.OS}}_{{.Arch}}"
+	gox -ldflags "$(LDFLAGS)" -output "dist/{{.Dir}}_{{.OS}}_{{.Arch}}" -osarch "$(GOX_OSARCH)"
 
 .PHONY: build install releases
