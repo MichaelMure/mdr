@@ -6,7 +6,7 @@ import (
 	"os"
 	"path"
 
-	"github.com/MichaelMure/go-term-markdown"
+	markdown "github.com/MichaelMure/go-term-markdown"
 	"github.com/awesome-gocui/gocui"
 	"github.com/mattn/go-isatty"
 	"github.com/pkg/errors"
@@ -128,7 +128,7 @@ func (ui *ui) layout(g *gocui.Gui) error {
 
 	v, err := g.SetView(renderView, ui.XOffset, -ui.YOffset, maxX, maxY, 0)
 	if err != nil {
-		if !gocui.IsUnknownView(err) {
+		if !errors.Is(err, gocui.ErrUnknownView) {
 			return err
 		}
 
