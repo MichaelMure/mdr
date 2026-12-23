@@ -1,9 +1,7 @@
 # mdr : MarkDown Renderer
 
-[![Build Status](https://travis-ci.org/MichaelMure/mdr.svg?branch=master)](https://travis-ci.org/MichaelMure/mdr)
-[![Go Report Card](https://goreportcard.com/badge/github.com/MichaelMure/mdr)](https://goreportcard.com/report/github.com/MichaelMure/mdr)
+[![Build](https://github.com/MichaelMure/mdr/actions/workflows/build.yml/badge.svg)](https://github.com/MichaelMure/mdr/actions)
 [![GitHub license](https://img.shields.io/github/license/MichaelMure/mdr.svg)](https://github.com/MichaelMure/mdr/blob/master/LICENSE)
-[![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/the-git-bug/Lobby)
 
 `mdr` is a standalone Markdown renderer for the terminal.
 
